@@ -1,0 +1,5 @@
+{
+  "name": "SpotiStats AI",
+  "description": "An AI-powered dashboard that uses Gemini with Google Search to retrieve and visualize detailed Spotify statistics, audio features, and insights for any song.",
+  "requestFramePermissions": []
+}
